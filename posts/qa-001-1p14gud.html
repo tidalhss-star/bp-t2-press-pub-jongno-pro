@@ -21,6 +21,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="프리즘 프로젝트의 실제 작동 구조">
   <meta property="og:description" content="2013년 6월. 내가 그 USB를 처음 봤을 때, 7장은 그냥 지루한 시스템 아키텍처였어. 몆몇 블로거들은 &quot;1~5장이 전부다&quot;라고 했고, 나도 그렇게 믿었지. 근데 미디어에 공개된 7장과 내 손에 든 7장의 해시값이 달랐어. 바로 그 지점에서 내가 틀렸단 걸 깨달았지.">
   <meta property="og:type" content="website">
